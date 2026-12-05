@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — TYS Ticari Yönetim Sistemi | Aytek Bilişim</title>
+<meta name="description" content="TYS Ticari Yönetim Sistemi gizlilik politikası: Google hesabı ve Google Drive verilerinin nasıl kullanıldığı.">
+<style>
+  :root { --lacivert:#10284a; --gri:#5b6678; --cizgi:#dde3ec; --zemin:#f4f6fa; --mavi:#1d5fa8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", Arial, sans-serif; background:var(--zemin); color:var(--lacivert); line-height:1.65; }
+  header { background:var(--lacivert); color:#fff; padding:28px 20px; }
+  header .ic, main { max-width:820px; margin:0 auto; }
+  header a { color:#bcd3f0; text-decoration:none; font-size:14px; }
+  header h1 { margin:8px 0 4px; font-size:26px; }
+  header p { margin:0; color:#bcd3f0; font-size:14px; }
+  main { background:#fff; border:1px solid var(--cizgi); border-radius:12px; padding:28px 32px; margin-top:24px; margin-bottom:40px; }
+  h2 { font-size:19px; margin:28px 0 8px; }
+  h2:first-child { margin-top:0; }
+  p, li { font-size:15.5px; }
+  ul { padding-left:22px; }
+  code { background:var(--zemin); padding:1px 6px; border-radius:4px; font-size:14px; }
+  a { color:var(--mavi); }
+  .not { background:var(--zemin); border-left:4px solid var(--mavi); padding:12px 16px; border-radius:6px; }
+  footer { text-align:center; color:var(--gri); font-size:13px; padding-bottom:32px; }
+  @media (max-width:600px) { main { padding:20px 18px; border-radius:0; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="ic">
+    <a href="index.html">← Aytek Bilişim ana sayfa</a>
+    <h1>Gizlilik Politikası</h1>
+    <p>TYS Ticari Yönetim Sistemi · Son güncelleme: 5 Aralık 2026</p>
+  </div>
+</header>
+
+<main>
+  <h2>Bu politika neyi kapsar?</h2>
+  <p>Bu politika, Aytek Bilişim tarafından geliştirilen <b>TYS Ticari Yönetim Sistemi</b> masaüstü programının ("TYS") verilerinizi nasıl işlediğini açıklar. Özellikle bilgisayarlar arası eşitleme için Google hesabınızla oturum açtığınızda Google'dan alınan verilerin nasıl kullanıldığını anlatır.</p>
+
+  <h2>TYS verilerinizi nerede tutar?</h2>
+  <p>TYS'ye girdiğiniz bütün iş kayıtları (teklif, proforma, cari, stok, kasa, banka, servis vb.) <b>yalnızca sizin bilgisayarınızda</b> bulunan veritabanında tutulur. Bu kayıtlar Aytek Bilişim'in sunucularına gönderilmez ve Aytek Bilişim tarafından görülmez.</p>
+
+  <h2>"Google ile Oturum Aç" kullanıldığında hangi verilere erişilir?</h2>
+  <p>Bilgisayarlarınız arasında internet üzerinden eşitleme yapmak için TYS'de "Google ile Oturum Aç" seçeneğini kullanırsanız, TYS Google'dan <b>yalnızca</b> şu izinleri ister:</p>
+  <ul>
+    <li><b>E-posta adresiniz</b> (<code>openid</code>, <code>email</code>): Hangi Google hesabının bağlı olduğunu program ekranında size göstermek için kullanılır.</li>
+    <li><b>Google Drive'ınızda TYS'ye ayrılmış gizli uygulama klasörü</b> (<code>drive.appdata</code>): Eşitleme dosyaları yalnızca bu klasöre yazılır ve buradan okunur.</li>
+  </ul>
+  <p class="not">TYS, Google Drive'ınızdaki <b>diğer dosya ve klasörleri göremez, okuyamaz, değiştiremez ve silemez</b>. Gmail, Kişiler, Takvim gibi diğer Google verilerinize erişmez.</p>
+
+  <h2>Google verileri nasıl kullanılır?</h2>
+  <ul>
+    <li>Bilgisayarlarınız arasında eşitlenen iş kayıtlarınızın değişiklik paketleri, <b>kendi Google Drive'ınızdaki</b> gizli uygulama klasöründe saklanır. Aynı Google hesabıyla oturum açan diğer bilgisayarlarınız bu paketleri okuyarak verileri eşitler.</li>
+    <li>Bu veriler Aytek Bilişim'e ya da üçüncü kişilere gönderilmez, satılmaz, paylaşılmaz. Reklam, profilleme ya da yapay zekâ modeli eğitimi amacıyla kullanılmaz.</li>
+    <li>Google'ın verdiği erişim anahtarı yalnızca sizin bilgisayarınızda, Windows'un veri koruma özelliğiyle (DPAPI) <b>şifrelenmiş</b> olarak tutulur. Google hesabı parolanız TYS tarafından hiçbir zaman görülmez ve saklanmaz.</li>
+    <li>Eski eşitleme dosyaları, programdaki ayara göre belirli bir süre sonra (varsayılan 7 gün) otomatik olarak silinir.</li>
+  </ul>
+
+  <h2>Google API Hizmetleri Kullanıcı Verileri Politikası</h2>
+  <p>TYS'nin Google API'lerinden aldığı bilgileri kullanması ve başka uygulamalara aktarması, Sınırlı Kullanım (Limited Use) gereklilikleri dahil olmak üzere <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na uygundur.</p>
+
+  <h2>İzni nasıl geri alırsınız, verileri nasıl silersiniz?</h2>
+  <ul>
+    <li><b>Bir bilgisayarda bağlantıyı kesmek için:</b> TYS › Ayarlar › Veritabanı &amp; Eşitleme › "Bu Bilgisayarda Oturumu Kapat".</li>
+    <li><b>İzni tamamen geri almak için:</b> <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">Google Hesabınız › Güvenlik › Üçüncü taraf uygulamalar</a> › TYS › "Erişimi kaldır". Bu, o hesabı kullanan bütün bilgisayarların bağlantısını keser.</li>
+    <li><b>Drive'daki eşitleme verilerini silmek için:</b> Google Drive › Ayarlar › Uygulamaları yönet › TYS › Seçenekler › "Gizli uygulama verilerini sil".</li>
+  </ul>
+  <p>Bu işlemler bilgisayarınızdaki TYS veritabanını silmez; kayıtlarınız bilgisayarınızda kalmaya devam eder.</p>
+
+  <h2>Çocukların gizliliği</h2>
+  <p>TYS işletmelere yönelik bir yazılımdır ve 18 yaşından küçüklere yönelik değildir.</p>
+
+  <h2>Değişiklikler</h2>
+  <p>Bu politika güncellenirse yeni hali bu sayfada yayınlanır ve üstteki "Son güncelleme" tarihi değiştirilir.</p>
+
+  <h2>İletişim</h2>
+  <p>Aytek Bilişim — Tuzla / İstanbul<br>
+     E-posta: <a href="mailto:aytekingunel@gmail.com">aytekingunel@gmail.com</a><br>
+     Telefon: 0 530 788 71 94</p>
+</main>
+
+<footer>© 2026 Aytek Bilişim · TYS Ticari Yönetim Sistemi</footer>
+</body>
+</html>
