@@ -284,7 +284,7 @@
       "urun": "tys",
       "ad": "TYS kurulum dosyası",
       "aciklama": "Tek bilgisayar için kurulum dosyası.",
-      "surum": "4.15.1",
+      "surum": "4.17.2",
       "url": "https://github.com/ByHabit/TYP/releases/latest/download/TYS_Kurulum.exe",
       "tur": "kurulum"
     }
@@ -322,8 +322,8 @@
     "icerikler": []
   },
   "_panel": {
-    "kayit": 11,
-    "zaman": "2026-12-10T18:32:41.036Z",
+    "kayit": 12,
+    "zaman": "2026-12-10T18:33:06.078Z",
     "not": "Bu bölümü panel yazar; değiştirmeyin."
   }
 }
