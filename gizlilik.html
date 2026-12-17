@@ -31,13 +31,13 @@
   <div class="ic">
     <a href="index.html">← Aytek Bilişim ana sayfa</a>
     <h1>Gizlilik Politikası</h1>
-    <p>TYS Ticari Yönetim Sistemi · Son güncelleme: 5 Aralık 2026</p>
+    <p>TYS Ticari Yönetim Sistemi · Son güncelleme: 17 Aralık 2026</p>
   </div>
 </header>
 
 <main>
   <h2>Bu politika neyi kapsar?</h2>
-  <p>Bu politika, Aytek Bilişim tarafından geliştirilen <b>TYS Ticari Yönetim Sistemi</b> masaüstü programının ("TYS") verilerinizi nasıl işlediğini açıklar. Özellikle bilgisayarlar arası eşitleme için Google hesabınızla oturum açtığınızda Google'dan alınan verilerin nasıl kullanıldığını anlatır.</p>
+  <p>Bu politika, Aytek Bilişim tarafından geliştirilen <b>TYS Ticari Yönetim Sistemi</b> masaüstü programının ("TYS") verilerinizi nasıl işlediğini açıklar. Özellikle bilgisayarlar arası eşitleme ve proje tekliflerinin bağlantıyla paylaşılması için Google hesabınızı bağladığınızda Google'dan alınan verilerin nasıl kullanıldığını anlatır.</p>
 
   <h2>TYS verilerinizi nerede tutar?</h2>
   <p>TYS'ye girdiğiniz bütün iş kayıtları (teklif, proforma, cari, stok, kasa, banka, servis vb.) <b>yalnızca sizin bilgisayarınızda</b> bulunan veritabanında tutulur. Bu kayıtlar Aytek Bilişim'in sunucularına gönderilmez ve Aytek Bilişim tarafından görülmez.</p>
@@ -48,13 +48,21 @@
     <li><b>E-posta adresiniz</b> (<code>openid</code>, <code>email</code>): Hangi Google hesabının bağlı olduğunu program ekranında size göstermek için kullanılır.</li>
     <li><b>Google Drive'ınızda TYS'ye ayrılmış gizli uygulama klasörü</b> (<code>drive.appdata</code>): Eşitleme dosyaları yalnızca bu klasöre yazılır ve buradan okunur.</li>
   </ul>
-  <p class="not">TYS, Google Drive'ınızdaki <b>diğer dosya ve klasörleri göremez, okuyamaz, değiştiremez ve silemez</b>. Gmail, Kişiler, Takvim gibi diğer Google verilerinize erişmez.</p>
+  <h2>Proje teklifini bağlantıyla paylaşma</h2>
+  <p>TYS'nin Proje Teklifleri modülünde <b>"Google Drive bağlantısıyla paylaş"</b> özelliğini kullanırsanız, bu özellik için ayrıca bir Google bağlantısı kurulur ve TYS şu izinleri ister:</p>
+  <ul>
+    <li><b>E-posta adresiniz</b> (<code>openid</code>, <code>email</code>): Paylaşımın hangi Google hesabıyla yapıldığını program ekranında göstermek için.</li>
+    <li><b>Yalnızca TYS'nin oluşturduğu Drive dosya ve klasörleri</b> (<code>drive.file</code>): TYS bu izinle Drive'ınızda <b>"TYS Proje Paylaşımları"</b> klasörünü açar, sizin seçtiğiniz teklif dosyalarını (teklif PDF'i, görseller, çizimler) teklife ait bir alt klasöre yükler ve <b>sizin isteğinizle</b> bu klasörü "bağlantıya sahip olan herkes görüntüleyebilir" olarak paylaşır. Bağlantıyı kime göndereceğinize siz karar verirsiniz.</li>
+  </ul>
+  <p>Paylaşılan dosyalar <b>kendi Google Drive'ınızda</b> durur ve sizin depolama alanınızı kullanır; Aytek Bilişim'e gönderilmez. Paylaşımı TYS'deki <b>"Paylaşımı kaldır"</b> komutuyla ya da doğrudan Google Drive'dan istediğiniz an kapatabilirsiniz; kaldırılan klasör Drive'ın çöp kutusuna taşınır ve bağlantı çalışmaz olur.</p>
+  <p class="not">TYS, Google Drive'ınızdaki <b>kendi oluşturmadığı dosya ve klasörleri göremez, okuyamaz, değiştiremez ve silemez</b>. Gmail, Kişiler, Takvim gibi diğer Google verilerinize erişmez.</p>
 
   <h2>Google verileri nasıl kullanılır?</h2>
   <ul>
     <li>Bilgisayarlarınız arasında eşitlenen iş kayıtlarınızın değişiklik paketleri, <b>kendi Google Drive'ınızdaki</b> gizli uygulama klasöründe saklanır. Aynı Google hesabıyla oturum açan diğer bilgisayarlarınız bu paketleri okuyarak verileri eşitler.</li>
     <li>Bu veriler Aytek Bilişim'e ya da üçüncü kişilere gönderilmez, satılmaz, paylaşılmaz. Reklam, profilleme ya da yapay zekâ modeli eğitimi amacıyla kullanılmaz.</li>
-    <li>Google'ın verdiği erişim anahtarı yalnızca sizin bilgisayarınızda, Windows'un veri koruma özelliğiyle (DPAPI) <b>şifrelenmiş</b> olarak tutulur. Google hesabı parolanız TYS tarafından hiçbir zaman görülmez ve saklanmaz.</li>
+    <li>Proje paylaşımında yüklenen dosyalar yalnızca sizin seçtiğiniz teklif dosyalarıdır; TYS bunları paylaşım klasörünü oluşturmak, güncellemek ve sizin isteğinizle kaldırmak dışında kullanmaz.</li>
+    <li>Google'ın verdiği erişim anahtarları yalnızca sizin bilgisayarınızda, Windows'un veri koruma özelliğiyle (DPAPI) <b>şifrelenmiş</b> olarak tutulur. Google hesabı parolanız TYS tarafından hiçbir zaman görülmez ve saklanmaz.</li>
     <li>Eski eşitleme dosyaları, programdaki ayara göre belirli bir süre sonra (varsayılan 7 gün) otomatik olarak silinir.</li>
   </ul>
 
@@ -65,6 +73,8 @@
   <ul>
     <li><b>Bir bilgisayarda bağlantıyı kesmek için:</b> TYS › Ayarlar › Veritabanı &amp; Eşitleme › "Bu Bilgisayarda Oturumu Kapat".</li>
     <li><b>İzni tamamen geri almak için:</b> <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">Google Hesabınız › Güvenlik › Üçüncü taraf uygulamalar</a> › TYS › "Erişimi kaldır". Bu, o hesabı kullanan bütün bilgisayarların bağlantısını keser.</li>
+    <li><b>Proje paylaşımı bağlantısını bir bilgisayarda kesmek için:</b> Paylaşım penceresinde "Hesabı değiştir" › "Bu bilgisayardaki bağlantıyı kes". Daha önce oluşturulmuş bağlantılar, siz kaldırana kadar çalışmaya devam eder.</li>
+    <li><b>Paylaşılan bir teklifi kapatmak için:</b> TYS'de teklifin paylaşım penceresinde "Paylaşımı kaldır" ya da Google Drive › Drive'ım › "TYS Proje Paylaşımları" altındaki klasörü silin.</li>
     <li><b>Drive'daki eşitleme verilerini silmek için:</b> Google Drive › Ayarlar › Uygulamaları yönet › TYS › Seçenekler › "Gizli uygulama verilerini sil".</li>
   </ul>
   <p>Bu işlemler bilgisayarınızdaki TYS veritabanını silmez; kayıtlarınız bilgisayarınızda kalmaya devam eder.</p>
