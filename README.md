@@ -1,1 +1,1 @@
-TYS TYS_SQL
+TYS Ticari Yönetim Sistemi tanıtım sitesi

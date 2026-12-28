@@ -1,16 +1,15 @@
 # Aytek Bilişim tanıtım sitesi
 
-TYS ve TYS SQL'i tanıtan site. Ana sayfa, iki ürün sayfası, indirme merkezi, iletişim ve içerikleri değiştirebileceğiniz bir panel içerir. Sunucu tarafı kod yoktur; GitHub Pages'te ücretsiz yayınlanır, istenirse her hostinge olduğu gibi yüklenebilir.
+TYS'yi tanıtan site. Ana sayfa, ürün sayfası, indirme merkezi, iletişim ve içerikleri değiştirebileceğiniz bir panel içerir. Sunucu tarafı kod yoktur; GitHub Pages'te ücretsiz yayınlanır, istenirse her hostinge olduğu gibi yüklenebilir.
 
 ## Klasörler
 
 | Klasör / dosya | Ne işe yarar |
 |---|---|
-| `index.html`, `tys.html`, `tys-sql.html`, `indir.html`, `iletisim.html` | Sayfalar |
+| `index.html`, `tys.html`, `indir.html`, `iletisim.html` | Sayfalar |
 | `urun.html` | Panelden eklediğiniz yeni ürünlerin sayfası (`urun.html?kod=…`) |
 | `veri/site.json` | Bütün metinler, listeler, bağlantılar. Panel bu dosyayı düzenler |
 | `assets/` | Stil, betik, logo; `assets/yuklemeler/` panelden yüklenen görsel ve videolar |
-| `indir/` | Kurulum kılavuzu |
 | `panel/` | Yönetim paneli |
 | `Yerel_Sunucu.ps1` | Siteyi bilgisayarınızda açar |
 
