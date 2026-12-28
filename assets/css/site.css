@@ -1,4 +1,4 @@
-/* Aytek Bilişim — TYS / TYS SQL tanıtım sitesi
+/* Aytek Bilişim — TYS tanıtım sitesi
    Renkler logodan: lacivert zemin, parıltı mavisi, çelik çember. */
 :root {
   --murekkep: #0D1F3C;      /* koyu lacivert: başlıklar, giriş zemini */
@@ -290,4 +290,24 @@ p { margin: 0 0 1em; max-width: 68ch; }
   .indirme { grid-template-columns: 44px 1fr; }
   .indirme .dugme, .indirme .yakinda { grid-column: 1 / -1; justify-self: start; }
   .iletisim { text-align: left; }
+}
+
+/* ── Tanıtım broşürü ─────────────────────────────────── */
+.bro-kapak { padding-block: 3rem 1.5rem; }
+.bro-icindekiler { list-style: none; padding: 0; margin: 2rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.bro-icindekiler a { display: block; padding: .4rem .9rem; background: #fff; border: 1px solid var(--cizgi); border-radius: 999px; text-decoration: none; font-size: .95rem; }
+.bro-bolum { padding-block: 2.5rem; border-top: 1px solid var(--cizgi); scroll-margin-top: 70px; }
+.bro-no { font-family: var(--fis); color: var(--mavi-koyu); margin: 0 0 .3rem; font-size: .9rem; }
+.bro-oge { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2rem; align-items: start; margin-top: 2.5rem; }
+.bro-oge.bro-yazi { grid-template-columns: 1fr; }
+.bro-oge ul { padding-left: 1.1rem; }
+.bro-oge figure.galeri { display: block; margin: 0; }
+.bro-oge figure.galeri img { width: auto; max-width: 100%; height: auto; max-height: 640px; aspect-ratio: auto; object-fit: contain; margin-inline: auto; border: 1px solid var(--cizgi); border-radius: 10px; box-shadow: 0 10px 30px rgba(13,31,60,.10); }
+@media (max-width: 860px) { .bro-oge { grid-template-columns: 1fr; gap: 1rem; } }
+@media print {
+  .ust, .alt-bilgi, .bro-kapak .dugmeler, .buyuk { display: none !important; }
+  body { background: #fff; font-size: 11pt; }
+  .bro-bolum { break-before: page; border: 0; padding-block: 0; }
+  .bro-oge { grid-template-columns: 1fr; gap: .5rem; margin-top: 1.2rem; break-inside: avoid; }
+  .bro-oge figure.galeri img { max-height: 120mm; box-shadow: none; }
 }

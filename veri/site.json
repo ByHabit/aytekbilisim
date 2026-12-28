@@ -11,11 +11,11 @@
     "konum": "Tuzla / İstanbul",
     "fiyatBaslik": "Fiyat bilgisi için arayın",
     "fiyatMetni": "İşletmenizin ihtiyacına göre kurulum, eğitim ve abonelik seçeneklerini telefonda birlikte belirleyelim.",
-    "altBilgi": "Küçük işletmeler için teklif, kasa, cari ve stok programları."
+    "altBilgi": "Küçük işletmeler için teklif, cari, kasa, stok ve servis programı."
   },
   "anasayfa": {
-    "baslik": "TYS Ticari Yönetim Sistemi ",
-    "altBaslik": "🚀 İşletmenizin Yeni Nesil Dijital Asistanı ile Tanışın! \nTeklif hazırlamak için saatlerce Excel tablolarıyla boğuştuğunuz günleri geride bırakın. \nTicari Yönetim Sistemi (TYS) ile saniyeler içinde profesyonel teklifler oluşturun; \ncari hesaplarınızı, borç-alacak durumunuzu ve nakit akışınızı tek ekrandan zahmetsizce yönetin.   \n✨ Neden TYS Kullanmalısınız? \n📄 Pratik Teklif & Proforma: Excel karmaşasına son verin; kurumsal logonuzla saniyeler içinde PDF teklifler ve proforma faturalar üretin.    \n💰 Tam Finansal Kontrol: Cari hesaplar, kasa, banka ve borç-alacak takibi her an parmaklarınızın ucunda olsun.    \n🔐 Gelişmiş Kullanıcı & Yetki Yönetimi: Ekibiniz için ayrı kullanıcılar tanımlayın, kimin hangi ekranlara erişebileceğini kolayca sınırlandırın.   \n🧩 Size Özel Sadeleştirilebilir Yapı: Karmaşık ekranlara mahkum olmayın! Kullanmadığınız modülleri tek tıkla kapatarak programı sadece kendi işinize göre kişiselleştirin.   \n🤖 Yapay Zeka Destekli Raporlama: Gelişmiş yapay zeka asistanı sayesinde işletmenizin verilerini analiz edin ve tek tıkla detaylı raporlar alın.   \n📦 Entegre Modüllerimiz:\n📌 Teklif & Proforma Fatura | 👥 Cari Hesap | 🏦 Banka & Kasa | 📦 Stok & Depo | 🛠️ Teknik Servis | 🛒 Hızlı Satış (POS) | 👨‍💼 Personel & Puantaj ",
+    "baslik": "TYS Ticari Yönetim Sistemi",
+    "altBaslik": "Teklif hazırlamak için Excel tablolarıyla boğuşmayın. Saniyeler içinde profesyonel teklif oluşturun; cari hesaplarınızı, kasanızı, bankanızı ve stoğunuzu tek programdan yönetin.",
     "fisBaslik": "Gün sonu",
     "fisSatirlari": [
       {
@@ -52,16 +52,18 @@
       },
       {
         "ad": "Yapay zekâ asistanı",
-        "deger": "dahil"
+        "deger": "seçmeli"
       },
       {
         "ad": "Otomatik yedekleme",
         "deger": "dahil"
+      },
+      {
+        "ad": "Telefonda TYS Mobil",
+        "deger": "ücretsiz"
       }
     ],
     "fisToplam": "Tek program",
-    "secimBaslik": "Hangisi size uygun?",
-    "secimMetni": "İki program aynı modüllere sahiptir. Fark, kaç bilgisayarda kullanacağınızdır.",
     "modullerBaslik": "Günlük işin tamamı",
     "moduller": [
       {
@@ -92,7 +94,7 @@
       {
         "ikon": "servis",
         "ad": "Teknik servis",
-        "aciklama": "Cihaz kabul, arıza ve durum takibi, servis formu yazdırma, tahsilatı kasaya işleme."
+        "aciklama": "Cihaz kabul ve yerinde servis kaydı, kalem kalem ücretlendirme, servis belgeleri, WhatsApp / SMS için hazır bilgilendirme mesajı."
       },
       {
         "ikon": "personel",
@@ -107,7 +109,7 @@
       {
         "ikon": "yz",
         "ad": "Yapay zekâ asistanı",
-        "aciklama": "\"Geçen ay en çok kime satış yaptım?\" gibi sorularınızı kendi verilerinizden yanıtlar."
+        "aciklama": "İsteğe bağlıdır: kendi API anahtarınızla açarsınız, sorularınızı verilerinize bakarak yanıtlar. İnternet gerekir."
       },
       {
         "ikon": "muhasebe",
@@ -123,43 +125,113 @@
         "ikon": "kullanici",
         "ad": "Kullanıcılar ve yetkiler",
         "aciklama": "Her çalışana kendi girişi; kâr, silme ve ayarlar gibi işlemler yetkiyle sınırlanır."
+      },
+      {
+        "ikon": "mimari",
+        "ad": "Proje teklifleri (mimarlık)",
+        "aciklama": "Görselli, açıklamalı proje teklifi; müşteriye sunum gösterisi ve proje dosyalarının arşivi."
+      },
+      {
+        "ikon": "esitleme",
+        "ad": "Birden çok bilgisayar",
+        "aciklama": "Yerel ağda ana bilgisayar ve terminal bağlantısı ya da Google Drive ile eşitleme."
+      },
+      {
+        "ikon": "telefon",
+        "ad": "TYS Mobil (Android)",
+        "aciklama": "Teklif, cari ve kasanız telefonda; PDF belgeleri WhatsApp ile gönderin. TYS kullanıcılarına ücretsiz."
+      },
+      {
+        "ikon": "sektor",
+        "ad": "Sektörünüze uyum",
+        "aciklama": "10 sektör şablonu: klinik, oto servis, inşaat, okul ve servis taşımacılığı, mağaza ve diğerleri."
       }
-    ]
+    ],
+    "nedenBaslik": "Neden TYS?",
+    "neden": [
+      {
+        "ikon": "teklif",
+        "ad": "Dakikalar değil, saniyeler",
+        "aciklama": "Kurumsal logonuzla teklif ve proforma hazırlayın, PDF olarak gönderin."
+      },
+      {
+        "ikon": "kasa",
+        "ad": "Para takibi tek ekranda",
+        "aciklama": "Cari, kasa ve banka hareketleri, borç ve alacak durumu her an önünüzde."
+      },
+      {
+        "ikon": "kullanici",
+        "ad": "İşinize göre sade",
+        "aciklama": "Kullanmadığınız modülleri kapatın, ekran adlarını sektörünüze göre değiştirin."
+      },
+      {
+        "ikon": "yedek",
+        "ad": "Verileriniz sizde",
+        "aciklama": "Program bilgisayarınızda internet olmadan çalışır ve her gün otomatik yedek alır."
+      }
+    ],
+    "vitrinBaslik": "Programdan ekranlar"
   },
   "urunler": [
     {
       "kod": "tys",
       "ad": "TYS",
       "tamAd": "Ticari Yönetim Sistemi",
-      "slogan": "Tek bilgisayarda çalışan işletmeler için.",
-      "kisa": "Kurulumu birkaç dakika sürer, ayrı bir sunucu gerekmez. Veriler bilgisayarınızda tek bir dosyada durur ve her gün otomatik yedeklenir.",
-      "kimeUygun": "Programı tek bilgisayarda kullanacak dükkân, büro ve servisler",
+      "slogan": "Küçük işletmenin günlük işi tek programda.",
+      "kisa": "Kurulumu birkaç dakika sürer, ayrı bir veritabanı sunucusu gerekmez. Verileriniz bilgisayarınızda durur ve her gün otomatik yedeklenir. İhtiyaç olduğunda ikinci bilgisayarı ve telefonunuzu da bağlayabilirsiniz.",
+      "kimeUygun": "Dükkân, mağaza, büro, teknik servis, atölye ve mimarlık ofisleri",
       "cizim": "tek",
       "ozellikler": [
         {
-          "baslik": "Kurulum ve kullanım",
+          "baslik": "Teklif ve belgeler",
           "maddeler": [
-            "Tek kurulum dosyası, ek program gerekmez",
-            "Veriler bilgisayarınızda, internet olmadan çalışır",
-            "Her gün otomatik yedek, tek tıkla geri yükleme",
-            "Programın içinde adım adım yardım"
+            "Teklif ve proforma, sürükle-bırak teklif tasarımı",
+            "PDF çıktı ve programdan e-posta ile gönderme",
+            "Karışık oranlarda KDV dökümü",
+            "Mimarlar için görselli Proje Teklifleri"
           ]
         },
         {
-          "baslik": "Satış ve tahsilat",
+          "baslik": "Cari, kasa ve banka",
           "maddeler": [
-            "Teklif, proforma ve satış belgeleri",
             "Cari bakiye, ekstre ve tahsilat makbuzu",
             "Kasa, X ve Z raporu, gün sonu arşivi",
-            "Hızlı satış ekranı ve barkod okuyucu"
+            "Banka hesapları, virman, IBAN bilgisi",
+            "Silinen kayıtlar için geri dönüşüm kutusu"
           ]
         },
         {
-          "baslik": "Stok ve servis",
+          "baslik": "Stok ve satış",
           "maddeler": [
             "Birden çok depo, transfer ve sayım",
-            "Barkod ve QR etiket yazdırma",
-            "Teknik servis kabul ve takip formu"
+            "Excel / CSV dosyasından toplu stok aktarma",
+            "Barkod, koli barkodu, QR ve termal etiket",
+            "Hızlı satış ekranı ve müşteri ekranı (isteğe bağlı açılır)"
+          ]
+        },
+        {
+          "baslik": "Servis ve personel",
+          "maddeler": [
+            "Teknik servis ve yerinde servis kaydı",
+            "Kabul, ücret bilgi ve teslim formları",
+            "Personel, puantaj, vardiya ve bordro"
+          ]
+        },
+        {
+          "baslik": "Bilgisayar ve telefon",
+          "maddeler": [
+            "Ana bilgisayar ve terminal; 6 haneli kodla eşleştirme",
+            "Google Drive ile bilgisayarlar arası eşitleme",
+            "TYS Mobil: Android telefonda QR ile eşleştirme"
+          ]
+        },
+        {
+          "baslik": "Kurulum ve güvenlik",
+          "maddeler": [
+            "Tek kurulum dosyası; güncelle, onar ve kaldır seçenekleri",
+            "Her gün otomatik yedek, tek tıkla geri yükleme",
+            "Kullanıcı girişi ve yetkiler",
+            "Destek paketiyle uzaktan arıza tespiti"
           ]
         }
       ],
@@ -167,16 +239,28 @@
         "Windows 10 veya Windows 11 (64 bit)",
         ".NET Framework 4.8 (Windows'ta genellikle hazır gelir)",
         "4 GB bellek, 500 MB boş disk",
-        "Yapay zekâ ve güncelleme için internet bağlantısı (isteğe bağlı)"
+        "Eşitleme (Google Drive), yapay zekâ ve güncelleme için internet (isteğe bağlı)"
       ],
       "sss": [
         {
           "soru": "İnternet olmadan çalışır mı?",
-          "cevap": "Evet. Program ve verileriniz bilgisayarınızda durur. İnternet yalnızca güncelleme denetimi, lisans doğrulama ve online yapay zekâ için kullanılır."
+          "cevap": "Evet. Program ve verileriniz bilgisayarınızda durur. İnternet yalnızca güncelleme, lisans doğrulama, Google Drive eşitlemesi ve yapay zekâ gibi özellikler için kullanılır."
         },
         {
-          "soru": "İleride ikinci bir bilgisayar eklersem ne olur?",
-          "cevap": "TYS SQL'e geçebilirsiniz. Mevcut verileriniz TYS SQL'e aktarılır; yeniden giriş yapmanız gerekmez."
+          "soru": "İkinci bir bilgisayarda kullanabilir miyim?",
+          "cevap": "Evet. Aynı ağdaki bilgisayarlardan biri ana bilgisayar olur, diğerleri 6 haneli eşleştirme koduyla terminal olarak bağlanır. Farklı yerlerdeki bilgisayarlar Google Drive ile eşitlenebilir. Her bilgisayar ayrıca lisanslanır."
+        },
+        {
+          "soru": "Telefondan kullanabilir miyim?",
+          "cevap": "Android telefonlar için TYS Mobil uygulaması vardır ve TYS kullanıcılarına ücretsizdir. İndirme merkezinden kurabilirsiniz."
+        },
+        {
+          "soru": "Lisans süresi biterse kayıtlarıma ne olur?",
+          "cevap": "Kayıtlarınız durur. Program açılır; görüntüleyebilir, yazdırabilir ve dışa aktarabilirsiniz. Yeni kayıt için lisansın yenilenmesi gerekir."
+        },
+        {
+          "soru": "Yapay zekâ özelliği zorunlu mu?",
+          "cevap": "Hayır, kapalı gelir. Açarsanız kendi API anahtarınızı girersiniz; sorunuzla ilgili veriler seçtiğiniz yapay zekâ sağlayıcısına internet üzerinden gönderilir."
         },
         {
           "soru": "Verilerim nasıl yedekleniyor?",
@@ -185,121 +269,102 @@
       ],
       "gorseller": [
         {
-          "dosya": "assets/yuklemeler/1792514156095-ana-ekran.webp",
-          "aciklama": "ANA EKRAN ( DASHBOARD)"
+          "dosya": "assets/yuklemeler/tanitim-ana-ekran.webp",
+          "aciklama": "Ana ekran: günlük ve aylık özet, hatırlatmalar"
         },
         {
-          "dosya": "assets/yuklemeler/1792514149346-ayarlar-firma-bilgileri.webp",
-          "aciklama": "Firma Bilgileriniz logonuz ve banka bilgileriniz ( Girdiğiniz bilgiler hazırlanan tekliflere eklenir."
+          "dosya": "assets/yuklemeler/tanitim-teklif-duzenle.webp",
+          "aciklama": "Teklif hazırlama: ürünler, KDV, iskonto ve kârlılık"
         },
         {
-          "dosya": "assets/yuklemeler/1792514136970-cari-kart.webp",
-          "aciklama": "Firma Bilgilerinizi ve logonuzu girdiğinizde Cari kart görüntüle dediğinizde Firmanızın Kartvizit'ini oluşturur."
+          "dosya": "assets/yuklemeler/tanitim-teklif-onizleme.webp",
+          "aciklama": "Müşteriye giden teklif çıktısı"
         },
         {
-          "dosya": "assets/yuklemeler/1792514129410-teklif-tasarimi.webp",
-          "aciklama": "Hazırlayacağınız Tekliflerin tasarımı için tasarım işlevsael ve basit editörü mevcuttur."
+          "dosya": "assets/yuklemeler/tanitim-etiket-tasarim.webp",
+          "aciklama": "Barkodlu etiket tasarımcısı"
+        },
+        {
+          "dosya": "assets/yuklemeler/tanitim-hizli-satis.webp",
+          "aciklama": "Hızlı satış ekranı"
+        },
+        {
+          "dosya": "assets/yuklemeler/tanitim-servis-takip.webp",
+          "aciklama": "Teknik servis takibi"
         }
       ],
-      "videolar": []
-    },
-    {
-      "kod": "tys-sql",
-      "ad": "TYS SQL",
-      "tamAd": "Ticari Yönetim Sistemi SQL",
-      "slogan": "Birden çok bilgisayarda aynı anda çalışan işletmeler için.",
-      "kisa": "Veriler bir sunucu bilgisayarda (MySQL veya MariaDB) durur; kasa, ofis ve depo bilgisayarları aynı verilerle aynı anda çalışır.",
-      "kimeUygun": "Kasada, ofiste ve depoda ayrı bilgisayarları olan işletmeler",
-      "cizim": "cok",
-      "ozellikler": [
-        {
-          "baslik": "Birden çok bilgisayar",
-          "maddeler": [
-            "Bütün terminaller aynı veritabanına bağlanır",
-            "Kasadaki satış ofiste anında görünür",
-            "İki kişi aynı kaydı düzenlerse kim, ne zaman değiştirdi gösterilir; kimse farkında olmadan diğerinin işini ezmez",
-            "Firma bilgileri, teklif tasarımı ve tanımlar bir kez girilir, bütün bilgisayarlarda geçerli olur"
-          ]
-        },
-        {
-          "baslik": "Satış ve tahsilat",
-          "maddeler": [
-            "Teklif, proforma ve satış belgeleri",
-            "Cari bakiye, ekstre ve tahsilat makbuzu",
-            "Kasa, X ve Z raporu, gün sonu arşivi",
-            "Hızlı satış ekranı ve barkod okuyucu"
-          ]
-        },
-        {
-          "baslik": "Güvenlik ve yedek",
-          "maddeler": [
-            "Kullanıcı girişi ve yetkiler bütün bilgisayarlarda aynı",
-            "Günlük otomatik yedek, günde bir kez",
-            "TYS'den verilerinizi aktarma sihirbazı"
-          ]
-        }
-      ],
-      "gereksinimler": [
-        "Windows 10 veya Windows 11 (64 bit), her bilgisayarda",
-        "Sunucu bilgisayarda MySQL 8.4 LTS veya MariaDB 11.4 LTS (ücretsiz)",
-        "Bilgisayarlar aynı yerel ağda (kablolu ya da Wi-Fi)",
-        ".NET Framework 4.8, 4 GB bellek"
-      ],
-      "sss": [
-        {
-          "soru": "Ayrı bir sunucu almam gerekiyor mu?",
-          "cevap": "Hayır. Gün boyu açık kalan bilgisayarlarınızdan biri sunucu olarak kullanılabilir. Kurulum kılavuzunda adım adım anlatılıyor."
-        },
-        {
-          "soru": "TYS'deki verilerimi taşıyabilir miyim?",
-          "cevap": "Evet. TYS SQL ilk açılışta TYS verilerinizi aktarma sihirbazı sunar; cariler, teklifler, kasa, stok ve diğer kayıtlarınız taşınır."
-        },
-        {
-          "soru": "Kaç bilgisayarda kullanabilirim?",
-          "cevap": "Her bilgisayarın lisansı ayrıca etkinleştirilir. İşletmenize uygun cihaz sayısını telefonda birlikte belirleyelim."
-        }
-      ],
-      "gorseller": [],
       "videolar": []
     }
   ],
   "indirmeler": [
     {
-      "urun": "tys-sql",
-      "ad": "TYS SQL kurulum dosyası",
-      "aciklama": "Her zaman en son sürümü indirir. Sunucuda ve bütün terminallerde aynı dosya kurulur.",
-      "surum": "1.0.0",
-      "url": "https://github.com/ByHabit/TYS_SQL/releases/latest/download/TYS_SQL_Kurulum.exe",
+      "urun": "tys",
+      "ad": "TYS kurulum dosyası (Windows)",
+      "aciklama": "Yeni kurulum ve güncelleme için aynı dosya. Kurulumdan sonra 14 gün deneyebilirsiniz.",
+      "surum": "4.18.2",
+      "url": "https://github.com/ByHabit/TYP/releases/latest/download/TYS_Kurulum.exe",
       "tur": "kurulum"
     },
     {
-      "urun": "tys-sql",
-      "ad": "Sunucu ve terminal kurulum kılavuzu",
-      "aciklama": "MySQL veya MariaDB kurulumu, güvenlik duvarı ve terminal bağlantısı; resimli anlatım.",
-      "surum": "",
-      "url": "indir/TYS_SQL_Kurulum_Kilavuzu.html",
-      "tur": "kilavuz"
-    },
-    {
       "urun": "tys",
-      "ad": "TYS kurulum dosyası",
-      "aciklama": "Tek bilgisayar için kurulum dosyası.",
-      "surum": "4.17.2",
-      "url": "https://github.com/ByHabit/TYP/releases/latest/download/TYS_Kurulum.exe",
+      "ad": "TYS Mobil (Android)",
+      "aciklama": "Telefon uygulaması. TYS kullanıcılarına ücretsiz; bilgisayardaki programla eşleştirilir.",
+      "surum": "0.3.2",
+      "url": "https://github.com/ByHabit/tysmobil/releases/latest/download/TYS_Mobil.apk",
       "tur": "kurulum"
     }
   ],
   "surumNotlari": [
     {
-      "urun": "tys-sql",
-      "surum": "1.0.0",
-      "tarih": "2026-10",
+      "urun": "tys",
+      "surum": "4.18.2",
+      "tarih": "23.12.2026",
       "maddeler": [
-        "İlk sürüm: birden çok bilgisayarda MySQL / MariaDB ile çalışma",
-        "Aynı kaydı iki kişi düzenlerse uyarı",
-        "Ortak ayarlar: firma bilgileri ve tasarım bütün bilgisayarlarda aynı",
-        "Bütün listelerde yeni arama ve filtre çubuğu",
-        "TYS'den veri aktarma sihirbazı"
+        "Teklif ve proforma çıktısında KDV oranlarına göre döküm"
+      ]
+    },
+    {
+      "urun": "tys",
+      "surum": "4.18.1",
+      "tarih": "17.12.2026",
+      "maddeler": [
+        "Mimarlar için Proje Teklifleri modülü: görseller, sunum gösterisi, proje dosyaları"
+      ]
+    },
+    {
+      "urun": "tys",
+      "surum": "4.18.0",
+      "tarih": "14.12.2026",
+      "maddeler": [
+        "Servis Takip penceresi ve servis defteri",
+        "Kurulumda güncelle, onar ve kaldır seçenekleri",
+        "Google Drive ile eşitleme için kurulum rolü"
+      ]
+    },
+    {
+      "urun": "tys",
+      "surum": "4.17.1",
+      "tarih": "03.12.2026",
+      "maddeler": [
+        "Google Drive ile bilgisayarlar arası eşitleme"
+      ]
+    },
+    {
+      "urun": "tys",
+      "surum": "4.17.0",
+      "tarih": "29.11.2026",
+      "maddeler": [
+        "TYS Mobil için QR kodla telefon eşleştirme",
+        "Yenilenen Hakkında ekranı"
+      ]
+    },
+    {
+      "urun": "tys",
+      "surum": "4.16.3",
+      "tarih": "23.11.2026",
+      "maddeler": [
+        "Ana bilgisayarı ağda bulma ve 6 haneli kodla bağlanma",
+        "Yenilenen ürün seçme penceresi, çoklu seçim"
       ]
     }
   ],
@@ -322,8 +387,391 @@
     "icerikler": []
   },
   "_panel": {
-    "kayit": 12,
-    "zaman": "2026-12-10T18:33:06.078Z",
+    "kayit": 14,
+    "zaman": "2026-12-28T15:00:00.000Z",
     "not": "Bu bölümü panel yazar; değiştirmeyin."
+  },
+  "kurulumAdimlari": [
+    "TYS kurulum dosyasını indirip çalıştırın.",
+    "Kurulum sihirbazını izleyin, ardından firma bilgilerinizi ve logonuzu girin.",
+    "Telefonda kullanacaksanız TYS Mobil dosyasını telefona indirin ve programdaki QR kodla eşleştirin.",
+    "Windows ya da telefon bir güvenlik uyarısı gösterirse ya da takıldığınız bir adım olursa bizi arayın."
+  ],
+  "brosur": {
+    "baslik": "TYS tanıtım broşürü",
+    "giris": "Kurulumdan ilk ayarlara, tekliften teknik servise: Ticari Yönetim Sistemi ile neler yapabileceğinizi ekran görüntüleriyle anlatıyoruz. Görüntülerdeki firma, müşteri ve tutarlar örnektir.",
+    "bolumler": [
+      {
+        "kimlik": "kurulum",
+        "baslik": "Kurulum",
+        "giris": "Tek bir kurulum dosyası vardır. Sihirbaz Türkçedir ve sizi adım adım yönlendirir.",
+        "ogeler": [
+          {
+            "baslik": "Yeni kurulum",
+            "metin": "İndirme merkezinden TYS_Kurulum.exe dosyasını indirip çalıştırın. Kurulum yönetici izni ister.",
+            "maddeler": [
+              "Lisans sözleşmesini onaylayın.",
+              "Kurulum klasörünü seçin (varsayılan: C:\\TYS).",
+              "Verilerin paylaşımını seçin: tek bilgisayar, Google Drive, ana bilgisayar ya da terminal.",
+              "İsterseniz masaüstü kısayolu oluşturun ve kurulumu tamamlayın."
+            ]
+          },
+          {
+            "baslik": "Güncelleme ve onarım",
+            "metin": "Program zaten kuruluysa sihirbaz bunu tanır ve size seçenek sunar.",
+            "maddeler": [
+              "Güncelle: verileriniz, ayarlarınız ve bilgisayarın rolü korunur.",
+              "Onar: program dosyaları, kısayollar ve arka plan hizmeti yeniden kurulur.",
+              "Temiz kurulum: ayarlar yedek klasörüne taşınır."
+            ]
+          }
+        ]
+      },
+      {
+        "kimlik": "ilk-ayarlar",
+        "baslik": "İlk ayarlar",
+        "giris": "Programı kullanmaya başlamadan önce birkaç bilgiyi bir kez girmeniz yeterlidir. Sağ üstteki ? düğmesi ya da F1, Başlangıç rehberini açar.",
+        "ogeler": [
+          {
+            "baslik": "Firma bilgileri",
+            "metin": "Buraya yazdıklarınız teklif, ekstre ve makbuzlara kendiliğinden gelir.",
+            "maddeler": [
+              "Firma adı, yetkili, slogan, adres ve vergi bilgileri",
+              "Birden fazla banka hesabı (IBAN)",
+              "Logo ve firma sertifikaları"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-firma.webp"
+          },
+          {
+            "baslik": "Tanımlar",
+            "metin": "Listelerde seçeceğiniz değerleri işinize göre düzenleyin.",
+            "maddeler": [
+              "Ölçü birimleri",
+              "Kasa ve stok kategorileri",
+              "Servis cihaz türleri, ürün türüne göre KDV kuralları"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-tanimlar.webp"
+          },
+          {
+            "baslik": "Modüller ve ana ekran",
+            "metin": "Kullanmadığınız modülü kapatın, ana ekranda yalnız takip ettiğiniz kartları bırakın.",
+            "maddeler": [
+              "Hızlı Satış ve Proje Teklifleri buradan açılır",
+              "Ana ekran kartları tek tek seçilir",
+              "Hızlı satış ürün tuşları düzenlenir"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-moduller.webp"
+          },
+          {
+            "baslik": "Tema ve görünüm",
+            "metin": "Arayüzü ve listelerdeki durum renklerini kendinize göre ayarlayın.",
+            "maddeler": [
+              "Program teması ve yazı boyutu",
+              "Teklif, kasa ve servis satır renkleri",
+              "Müşteriye giden çıktının yazı renkleri"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-tema.webp"
+          },
+          {
+            "baslik": "Güvenlik ve kullanıcılar",
+            "metin": "Programı açılış şifresiyle ya da kullanıcı adı ve şifreyle koruyun.",
+            "maddeler": [
+              "Birden fazla kullanıcı ve rol",
+              "Teklifi hazırlayan personel listesi"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-guvenlik.webp"
+          }
+        ]
+      },
+      {
+        "kimlik": "ana-ekran",
+        "baslik": "Ana ekran",
+        "giris": "Günün durumu tek ekranda görünür.",
+        "ogeler": [
+          {
+            "baslik": "Özet kartları ve hatırlatmalar",
+            "metin": "Bir karta çift tıkladığınızda ilgili modül açılır.",
+            "maddeler": [
+              "Günlük ve aylık gelir, gider, net",
+              "Açık teklifler, borçlu ve alacaklı müşteriler, servisteki cihazlar",
+              "Süresi yaklaşan teklifler ve borçlu cariler",
+              "Ctrl+F ile her yerden genel arama"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-ana-ekran.webp"
+          }
+        ]
+      },
+      {
+        "kimlik": "teklif",
+        "baslik": "Teklif ve proforma",
+        "giris": "Teklifi hazırlayın, PDF verin, onaylanınca proformaya çevirin.",
+        "ogeler": [
+          {
+            "baslik": "Teklif listesi",
+            "metin": "Tüm teklifler tutar, kâr ve durum bilgisiyle listelenir.",
+            "maddeler": [
+              "Arama, dönem ve durum süzgeçleri",
+              "Kopyalama ve proformaya dönüştürme"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-teklif-listesi.webp"
+          },
+          {
+            "baslik": "Teklif hazırlama",
+            "metin": "Müşteriyi cariden, ürünleri stoktan ya da Excel listesinden ekleyin.",
+            "maddeler": [
+              "Satır bazında KDV ve iskonto",
+              "Alış fiyatından kâr ve maliyet hesabı (müşteri görmez)",
+              "Türkçe belge ya da farklı dil ve para birimi",
+              "Tedarik listesi ve gizli iç not"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-teklif-duzenle.webp"
+          },
+          {
+            "baslik": "Önizleme ve PDF",
+            "metin": "Logonuz ve firma bilgilerinizle hazır çıktı; yazdırın, PDF ya da HTML olarak kaydedin.",
+            "maddeler": [],
+            "gorsel": "assets/yuklemeler/tanitim-teklif-onizleme.webp"
+          },
+          {
+            "baslik": "Teklif tasarım editörü",
+            "metin": "Belgedeki blokları sürükleyip taşıyın, boyutlandırın.",
+            "maddeler": [
+              "Logo, firma, müşteri, ürün tablosu, banka ve not blokları",
+              "Birden fazla tasarım kaydedip varsayılanı seçme"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-tasarim-editoru.webp"
+          },
+          {
+            "baslik": "Çıktı ayarları",
+            "metin": "Belgelerin nasıl açılacağını ve neleri göstereceğini siz belirlersiniz.",
+            "maddeler": [
+              "Program penceresinde ya da tarayıcıda önizleme",
+              "Müşteri logosu, kalem iskontosu, KDV gösterimi"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-teklif-ayar.webp"
+          },
+          {
+            "baslik": "Proforma fatura",
+            "metin": "Teklifin bütün bilgileri ayrı numaralı bir proformaya kopyalanır; asıl teklif korunur.",
+            "maddeler": [],
+            "gorsel": "assets/yuklemeler/tanitim-proforma.webp"
+          },
+          {
+            "baslik": "Stoktan düşme",
+            "metin": "Dönüştürme ve onayda program hangi ürünün kaç adet düşeceğini gösterip sorar.",
+            "maddeler": [],
+            "gorsel": "assets/yuklemeler/tanitim-stoktan-dus.webp"
+          }
+        ]
+      },
+      {
+        "kimlik": "cari",
+        "baslik": "Cari hesaplar",
+        "giris": "Müşteri ve tedarikçilerin borç, alacak ve geçmişi tek yerde.",
+        "ogeler": [
+          {
+            "baslik": "Cari listesi",
+            "metin": "Bakiyeler renkli gösterilir; vade takibi ve veri aktarımı aynı ekrandadır.",
+            "maddeler": [
+              "₺, USD, EUR ve GBP ile ayrı ayrı bakiye",
+              "Toplu ekstre"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-cari.webp"
+          },
+          {
+            "baslik": "Hareketler ve ekstre",
+            "metin": "Her carinin borçlandırma, tahsilat ve ödeme hareketleri.",
+            "maddeler": [
+              "Makbuz ve ekstre çıktısı",
+              "Stoktan ürün ekleyerek veresiye satış"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-cari-hareket.webp"
+          }
+        ]
+      },
+      {
+        "kimlik": "kasa",
+        "baslik": "Kasa ve banka",
+        "giris": "Nakit akışı, ödeme türleri ve gün sonu.",
+        "ogeler": [
+          {
+            "baslik": "Kasa işlemi",
+            "metin": "Gelir, gider, borçlandırma ve alacaklandırma tek pencereden girilir.",
+            "maddeler": [
+              "Nakit, kredi kartı, havale, çek ve senet",
+              "X raporu (ara rapor) ve Z raporu (gün kapanışı)",
+              "Çek/senet portföyü ve muhasebeci paketi"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-kasa.webp"
+          },
+          {
+            "baslik": "Banka",
+            "metin": "Banka hesaplarındaki hareketleri ayrı izleyin.",
+            "maddeler": [
+              "Hesaplar arası virman",
+              "Hesap ekstresi içe aktarma",
+              "Hareketi cariye bağlama"
+            ]
+          }
+        ]
+      },
+      {
+        "kimlik": "stok",
+        "baslik": "Stok, barkod ve etiket",
+        "giris": "Ürün kartından raf etiketine kadar.",
+        "ogeler": [
+          {
+            "baslik": "Stok listesi",
+            "metin": "Toplam ürün, stok değeri, kritik ve tükenen sayıları üstte görünür.",
+            "maddeler": [
+              "Birden fazla depo, transfer ve sayım",
+              "Toplu alış, fiyat güncelleme ve KDV atama"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-stok.webp"
+          },
+          {
+            "baslik": "Ürün kartı",
+            "metin": "Fiyat, kâr oranı, stok sınırları ve fotoğraf; barkodu program üretebilir.",
+            "maddeler": [
+              "Adet, paket, koli, kutu birimleri",
+              "Beden ve renk",
+              "Etiket önizlemesi"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-stok-kart.webp"
+          },
+          {
+            "baslik": "Toplu etiket baskısı",
+            "metin": "Şablonu seçin, ürünleri işaretleyin, adetleri girip basın.",
+            "maddeler": [
+              "A4 sayfa, raf etiketi ve termal rulo şablonları",
+              "PNG olarak kaydetme"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-etiket-baski.webp"
+          },
+          {
+            "baslik": "Etiket tasarımcısı",
+            "metin": "Etiketinizi milimetre ölçüsüyle kendiniz tasarlayın.",
+            "maddeler": [
+              "Ürün adı, fiyat, barkod ve resim öğeleri",
+              "Sihirbazla yeni tasarım",
+              "Yazıcı seçimi ve önizleme"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-etiket-tasarim.webp"
+          }
+        ]
+      },
+      {
+        "kimlik": "hizli-satis",
+        "baslik": "Hızlı satış",
+        "giris": "Tezgâh satışı için barkod odaklı ekran.",
+        "ogeler": [
+          {
+            "baslik": "Barkod okutun, satın",
+            "metin": "Ürün sepete eklenir; ödeme kasaya kendiliğinden işlenir.",
+            "maddeler": [
+              "Nakit, kredi kartı, veresiye ve parçalı ödeme",
+              "İndirim, para üstü ve müşteri ekranı",
+              "Kategorili ürün tuşları"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-hizli-satis.webp"
+          }
+        ]
+      },
+      {
+        "kimlik": "servis",
+        "baslik": "Teknik servis",
+        "giris": "Cihaz kabulünden teslimata kadar.",
+        "ogeler": [
+          {
+            "baslik": "Cihaz kaydı",
+            "metin": "Müşteri, cihaz, arıza, aksesuar, kapora ve fotoğraflar.",
+            "maddeler": [
+              "Yerinde servis kaydı da açılır"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-servis-kayit.webp"
+          },
+          {
+            "baslik": "Servis takip",
+            "metin": "Her tespit ve işlem fiyatı ve müşteri kararıyla deftere yazılır.",
+            "maddeler": [
+              "Durum adımları: serviste, ücret bildirilecek, işlemde, hazır, teslim",
+              "WhatsApp ya da SMS için hazır mesaj",
+              "Kabul, ücret bilgi ve teslim formları"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-servis-takip.webp"
+          }
+        ]
+      },
+      {
+        "kimlik": "personel",
+        "baslik": "Personel",
+        "giris": "Özlük, puantaj ve maaş.",
+        "ogeler": [
+          {
+            "baslik": "Personel kartı",
+            "metin": "Özlük bilgileri, fotoğraf, belgeler ve izin bakiyesi.",
+            "maddeler": [
+              "Puantaj ve maaş ödemesi; ödeme kasaya gider olarak işlenir",
+              "Toplu zam ve prim",
+              "Vardiyalı çalışma düzeni"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-personel.webp"
+          }
+        ]
+      },
+      {
+        "kimlik": "proje",
+        "baslik": "Proje teklifleri",
+        "giris": "Mimarlık ve iç mimarlık büroları için görsel ağırlıklı teklif.",
+        "ogeler": [
+          {
+            "baslik": "Proje listesi",
+            "metin": "Her teklif kapak görseliyle bir kart olarak görünür.",
+            "maddeler": [],
+            "gorsel": "assets/yuklemeler/tanitim-proje-liste.webp"
+          },
+          {
+            "baslik": "Teklif blokları",
+            "metin": "Görseller, hizmet aşamaları, bedel, ödeme planı, takvim, çizim dosyaları ve şartlar.",
+            "maddeler": [
+              "Blokları açıp kapatma ve sıralama",
+              "Revizyon takibi"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-proje-duzenle.webp"
+          },
+          {
+            "baslik": "Sunum modu",
+            "metin": "Ofiste tam ekran sunun; müşteriye PDF, web sunum ya da proje paketi olarak gönderin.",
+            "maddeler": [],
+            "gorsel": "assets/yuklemeler/tanitim-proje-sunum.webp"
+          }
+        ]
+      },
+      {
+        "kimlik": "sistem",
+        "baslik": "Veri, eşitleme ve yapay zekâ",
+        "giris": "Verileriniz sizin bilgisayarınızda kalır.",
+        "ogeler": [
+          {
+            "baslik": "Veritabanı ve yedek",
+            "metin": "Program açılırken otomatik yedek alır; yedekten geri yükleyebilirsiniz.",
+            "maddeler": [
+              "Tek bilgisayar, ana bilgisayar, terminal ya da Google Drive ile bulut eşitleme",
+              "Yeni dönem ve veritabanı bakımı"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-veritabani.webp"
+          },
+          {
+            "baslik": "Yapay zekâ (seçmeli)",
+            "metin": "Varsayılan olarak kapalıdır. Açarsanız rapor ve programın kullanımı hakkında soru sorabilirsiniz.",
+            "maddeler": [
+              "Online sağlayıcı kendi API anahtarınızla çalışır",
+              "Müşteri adlarını ve telefonları göndermeden önce gizleme seçeneği"
+            ],
+            "gorsel": "assets/yuklemeler/tanitim-yapay-zeka.webp"
+          }
+        ]
+      }
+    ]
   }
 }

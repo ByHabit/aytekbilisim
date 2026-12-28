@@ -160,7 +160,7 @@
   }
 
   // ── Form tanımı ───────────────────────────────────────
-  var IKONLAR = ["teklif", "cari", "kasa", "banka", "stok", "servis", "personel", "pos", "yz", "muhasebe", "yedek", "kullanici"];
+  var IKONLAR = ["teklif", "cari", "kasa", "banka", "stok", "servis", "personel", "pos", "yz", "muhasebe", "yedek", "kullanici", "mimari", "esitleme", "telefon", "sektor"];
   function urunSecenekleri() { return (veri.urunler || []).map(function (u) { return [u.kod, u.ad]; }); }
 
   function kodUret(ad) {
@@ -173,7 +173,7 @@
 
   function urunYonetimi(f) {
     var l = veri.urunler || (veri.urunler = []);
-    f.appendChild(el("p", { metin: "Ürünler menüde, ana sayfadaki “Hangisi size uygun?” bölümünde ve indirme merkezinde bu sırayla görünür. Yeni ürünün sayfası kendiliğinden oluşur; içeriğini soldaki sekmesinden doldurun." }));
+    f.appendChild(el("p", { metin: "Ürünler menüde, ana sayfadaki indirme merkezinde bu sırayla görünür. Yeni ürünün sayfası kendiliğinden oluşur; içeriğini soldaki sekmesinden doldurun." }));
     var kutu = el("div", { sinif: "p-liste" });
     kutu.appendChild(el("div", { sinif: "p-liste-baslik" }, [el("b", { metin: "Ürünler (" + l.length + ")" }),
       el("button", { type: "button", sinif: "p-dugme p-kucuk", metin: "+ Yeni ürün ekle", onclick: function () {
@@ -184,7 +184,7 @@
         durum("“" + ad.trim() + "” eklendi; sayfa adresi urun.html?kod=" + kod, "basari");
       } })]));
     l.forEach(function (u, i) {
-      var sabit = u.kod === "tys" || u.kod === "tys-sql";
+      var sabit = u.kod === "tys";
       kutu.appendChild(el("div", { sinif: "p-oge" }, [el("div", { sinif: "p-oge-ust" }, [
         el("span", { sinif: "ad", metin: (i + 1) + ". " + u.ad + "  (sayfa: " + (sabit ? u.kod + ".html" : "urun.html?kod=" + u.kod) + ")" }),
         el("button", { type: "button", sinif: "p-dugme p-kucuk", "aria-label": "Yukarı taşı", metin: "↑", onclick: function () { if (i > 0) { l.splice(i - 1, 0, l.splice(i, 1)[0]); kirliYap(true); sekmeAc("urunler"); } } }),
@@ -218,7 +218,11 @@
         { k: "fisBaslik", ad: "Fiş başlığı", ipucu: "Fişte firma adının altında, tarihin önünde görünür" },
         { k: "fisSatirlari", ad: "Fiş satırları", tur: "liste", ogeAd: "Satır", alanlar: [{ k: "ad", ad: "Sol yazı" }, { k: "deger", ad: "Sağ yazı" }] },
         { k: "fisToplam", ad: "Fiş toplam satırı" },
-        { k: "secimBaslik", ad: "“Hangisi size uygun” başlığı" }, { k: "secimMetni", ad: "Seçim bölümü metni", tur: "uzun" },
+        { k: "nedenBaslik", ad: "“Neden TYS” başlığı" },
+        { k: "neden", ad: "Neden TYS maddeleri", tur: "liste", ogeAd: "Madde", alanlar: [
+          { k: "ikon", ad: "Simge", tur: "secim", secenekler: function () { return IKONLAR.map(function (i) { return [i, i]; }); } },
+          { k: "ad", ad: "Ad" }, { k: "aciklama", ad: "Açıklama", tur: "uzun" }] },
+        { k: "vitrinBaslik", ad: "Ekran görüntüleri başlığı", ipucu: "Görseller TYS ürün sekmesinden gelir" },
         { k: "modullerBaslik", ad: "Modüller başlığı" },
         { k: "moduller", ad: "Modüller", tur: "liste", ogeAd: "Modül", alanlar: [
           { k: "ikon", ad: "Simge", tur: "secim", secenekler: function () { return IKONLAR.map(function (i) { return [i, i]; }); } },
@@ -436,7 +440,7 @@
       ozet: function (o) { return o.kategori ? "(" + o.kategori + ")" : ""; },
       yeni: function () { return { id: Date.now().toString(36), baslik: "", aciklama: "", tur: "video", adres: "", kategori: e.kategoriler[0] || "", urun: "hepsi", tarih: bugun }; },
       alanlar: [
-        { k: "baslik", ad: "Başlık", ipucu: "Örneğin: TYS SQL sunucu kurulumu (MariaDB)" },
+        { k: "baslik", ad: "Başlık", ipucu: "Örneğin: Terminal bilgisayarı ana bilgisayara bağlama" },
         { k: "aciklama", ad: "Açıklama", tur: "uzun", ipucu: "Ne anlatılıyor, hangi adımlar var; satır başları korunur" },
         { k: "adres", ad: "Video ya da görsel", tur: "medya", ipucu: "İsteğe bağlı: boş bırakılırsa yazılı anlatım olarak görünür" },
         { k: "kategori", ad: "Kategori", tur: "secim", secenekler: function () { return [["", "(Kategorisiz)"]].concat(e.kategoriler.map(function (k) { return [k, k]; })); } },

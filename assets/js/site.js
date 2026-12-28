@@ -1,4 +1,4 @@
-/* Aytek Bilişim — TYS / TYS SQL tanıtım sitesi.
+/* Aytek Bilişim — TYS tanıtım sitesi.
    Bütün içerik veri/site.json dosyasından gelir; panel (panel/) bu dosyayı düzenler. */
 (function () {
   "use strict";
@@ -35,6 +35,10 @@
     eposta: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/>',
     konum: '<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
     ara: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
+    mimari: '<path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/>',
+    esitleme: '<path d="M4 9a8 8 0 0 1 14-3l2 2M20 4v4h-4M20 15a8 8 0 0 1-14 3l-2-2M4 20v-4h4"/>',
+    telefon: '<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>',
+    sektor: '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
     egitim: '<path d="M3 8l9-4 9 4-9 4z"/><path d="M7 10v5c1.5 1.4 3.2 2 5 2s3.5-.6 5-2v-5M21 8v6"/>'
   };
   function simge(ad) {
@@ -73,7 +77,7 @@
   function ustMenu(g) {
     var sayfalar = [["index.html", "Ana sayfa", "ana"]]
       .concat((VERI.urunler || []).map(function (u) { return [urunAdres(u), u.ad, u.kod]; }))
-      .concat([["indir.html", "İndirme merkezi", "indir"], ["egitim.html", "Eğitim", "egitim"], ["iletisim.html", "İletişim", "iletisim"]]);
+      .concat([["tanitim.html", "Tanıtım broşürü", "tanitim"], ["indir.html", "İndirme merkezi", "indir"], ["egitim.html", "Eğitim", "egitim"], ["iletisim.html", "İletişim", "iletisim"]]);
     var etkin = SAYFA === "urun" ? URUN : SAYFA;
     var m = sayfalar.map(function (s) {
       return '<li><a href="' + esc(s[0]) + '"' + (s[2] === etkin ? ' aria-current="page"' : "") + ">" + esc(s[1]) + "</a></li>";
@@ -91,7 +95,7 @@
     $("#alt").innerHTML =
       '<div class="kap"><div><h3>' + esc(g.firma) + "</h3><p>" + esc(g.altBilgi) + "</p></div>" +
       "<div><h3>Programlar</h3><ul>" + v.urunler.map(function (u) { return '<li><a href="' + esc(urunAdres(u)) + '">' + esc(u.tamAd) + "</a></li>"; }).join("") +
-      '<li><a href="indir.html">İndirme merkezi</a></li><li><a href="egitim.html">Eğitim merkezi</a></li></ul></div>' +
+      '<li><a href="indir.html">İndirme merkezi</a></li><li><a href="egitim.html">Eğitim merkezi</a></li><li><a href="gizlilik.html">Gizlilik politikası</a></li></ul></div>' +
       "<div><h3>İletişim</h3><ul><li>" + esc(g.kisi) + '</li><li><a href="tel:' + esc(g.telefonLink) + '">' + esc(g.telefon) + "</a></li>" + ep + "</ul></div>" +
       '<div class="telif">© ' + new Date().getFullYear() + " " + esc(g.firma) + "</div></div>";
   }
@@ -101,7 +105,7 @@
       '<a class="tel" href="tel:' + esc(g.telefonLink) + '">' + simge("tel") + esc(g.telefon) + "</a></div></div></section>";
   }
 
-  function urunAdres(u) { return (u.kod === "tys" || u.kod === "tys-sql") ? u.kod + ".html" : "urun.html?kod=" + encodeURIComponent(u.kod); }
+  function urunAdres(u) { return u.kod === "tys" ? u.kod + ".html" : "urun.html?kod=" + encodeURIComponent(u.kod); }
 
   // YouTube bağlantısından video kimliği (watch?v=, youtu.be/, shorts/, embed/)
   function youtubeKimlik(adres) {
@@ -111,36 +115,71 @@
 
   function urunBul(v, kod) { for (var i = 0; i < v.urunler.length; i++) if (v.urunler[i].kod === kod) return v.urunler[i]; return null; }
 
+  // ── Ekran görüntüleri ─────────────────────────────────
+  function galeriKutulari(liste) {
+    return '<div class="galeri">' + liste.map(function (x) {
+      return '<figure><img src="' + esc(x.dosya) + '" alt="' + esc(x.aciklama) + '" loading="lazy"><figcaption>' + esc(x.aciklama) + "</figcaption></figure>";
+    }).join("") + "</div>";
+  }
+  function galeriBagla() {
+    Array.prototype.forEach.call(document.querySelectorAll(".galeri img"), function (img) {
+      img.addEventListener("click", function () {
+        var k = document.createElement("div"); k.className = "buyuk"; k.innerHTML = '<img src="' + img.src + '" alt="' + esc(img.alt) + '">';
+        k.addEventListener("click", function () { k.remove(); }); document.body.appendChild(k);
+      });
+    });
+  }
+  function modulKutulari(liste) {
+    return '<div class="moduller">' + (liste || []).map(function (m) {
+      return '<div class="modul"><div class="modul-simge">' + simge(m.ikon) + "</div><div><h3>" + esc(m.ad) + "</h3><p>" + esc(m.aciklama) + "</p></div></div>";
+    }).join("") + "</div>";
+  }
+
   // ── Ana sayfa ─────────────────────────────────────────
   function anaSayfa(v) {
-    var a = v.anasayfa, g = v.genel;
+    var a = v.anasayfa, g = v.genel, u = v.urunler[0];
     var bugun = new Date().toLocaleDateString("tr-TR", { day: "2-digit", month: "2-digit", year: "numeric" });
     var satirlar = (a.fisSatirlari || []).map(function (s) {
       return '<div class="fis-satir"><span class="ad">' + esc(s.ad) + '</span><span class="noktalar"></span><span class="deger">' + esc(s.deger) + "</span></div>";
     }).join("");
-    var secim = v.urunler.map(function (u) {
-      return '<article class="secenek"><div class="secenek-cizim">' + cizim(u.cizim) + "</div>" +
-        '<h3 class="urun-ad">' + esc(u.ad) + "<small>" + esc(u.tamAd) + "</small></h3>" +
-        "<p>" + esc(u.slogan) + " " + esc(u.kisa) + "</p>" +
-        '<p class="uygun"><b>Kimler için:</b> ' + esc(u.kimeUygun) + "</p>" +
-        '<div class="alt"><a class="dugme dugme-acik" href="' + esc(urunAdres(u)) + '">' + esc(u.ad) + ' hakkında</a><a class="dugme dugme-cizgi" href="indir.html#' + esc(u.kod) + '">İndir</a></div></article>';
-    }).join("");
-    var moduller = (a.moduller || []).map(function (m) {
-      return '<div class="modul"><div class="modul-simge">' + simge(m.ikon) + "</div><div><h3>" + esc(m.ad) + "</h3><p>" + esc(m.aciklama) + "</p></div></div>";
-    }).join("");
+    var gor = ((u && u.gorseller) || []).filter(function (x) { return x && x.dosya; });
+    function bolum(baslik, ic, ek) {
+      return '<section class="bolum"' + (ek || "") + '><div class="kap"><div class="bolum-baslik"><h2>' + esc(baslik) + "</h2></div>" + ic + "</div></section>";
+    }
 
     $("#icerik").innerHTML =
       '<section class="giris"><div class="kap"><div><h1>' + esc(a.baslik) + "</h1><p>" + esc(a.altBaslik) + "</p>" +
-      '<div class="dugmeler"><a class="dugme dugme-ana" href="#secim">Size uygun programı seçin</a><a class="dugme dugme-hayalet" href="indir.html">' + simge("indir") + "İndirme merkezi</a></div></div>" +
+      '<div class="dugmeler"><a class="dugme dugme-ana" href="indir.html">' + simge("indir") + "Ücretsiz deneyin</a>" +
+      (u ? '<a class="dugme dugme-hayalet" href="' + esc(urunAdres(u)) + '">Tüm özellikler</a>' : "") + "</div></div>" +
       '<div class="yazici" aria-label="Programdaki modüller"><div class="fis"><div class="fis-ust"><strong>' + esc(g.firma) + "</strong><span>" + esc(a.fisBaslik) + " " + bugun + "</span></div>" +
       satirlar + '<div class="fis-toplam"><span>Toplam</span><span>' + esc(a.fisToplam) + '</span></div><div class="barkod" aria-hidden="true"></div>' +
       '<div class="fis-alt">' + esc(g.telefon) + "</div></div></div></div></section>" +
-      '<section class="bolum" id="secim"><div class="kap"><div class="bolum-baslik"><h2>' + esc(a.secimBaslik) + "</h2><p>" + esc(a.secimMetni) + '</p></div><div class="secim">' + secim + "</div></div></section>" +
-      '<section class="bolum" style="padding-top:0"><div class="kap"><div class="bolum-baslik"><h2>' + esc(a.modullerBaslik) + '</h2></div><div class="moduller">' + moduller + "</div></div></section>" +
+      ((a.neden || []).length ? bolum(a.nedenBaslik, modulKutulari(a.neden)) : "") +
+      (gor.length ? bolum(a.vitrinBaslik || "Programdan ekranlar", galeriKutulari(gor), ' style="padding-top:0"') : "") +
+      bolum(a.modullerBaslik, modulKutulari(a.moduller), ' style="padding-top:0"') +
       fiyatBandi(g);
+    galeriBagla();
   }
 
   // ── Ürün sayfası ──────────────────────────────────────
+  function brosurSayfasi(v) {
+    var b = v.brosur || { bolumler: [] };
+    var icindekiler = b.bolumler.map(function (x, i) { return '<li><a href="#' + esc(x.kimlik) + '">' + (i + 1) + ". " + esc(x.baslik) + "</a></li>"; }).join("");
+    var govde = b.bolumler.map(function (x, i) {
+      return '<section class="bro-bolum" id="' + esc(x.kimlik) + '"><div class="kap"><p class="bro-no">Bölüm ' + (i + 1) + "</p><h2>" + esc(x.baslik) + "</h2><p>" + esc(x.giris) + "</p>" +
+        (x.ogeler || []).map(function (o) {
+          var m = (o.maddeler || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("");
+          return '<article class="bro-oge' + (o.gorsel ? "" : " bro-yazi") + '"><div><h3>' + esc(o.baslik) + "</h3><p>" + esc(o.metin) + "</p>" + (m ? "<ul>" + m + "</ul>" : "") + "</div>" +
+            (o.gorsel ? '<figure class="galeri"><img src="' + esc(o.gorsel) + '" alt="' + esc(x.baslik + ": " + o.baslik) + '"></figure>' : "") + "</article>";
+        }).join("") + "</div></section>";
+    }).join("");
+    $("#icerik").innerHTML = '<div class="kap bro-kapak"><h1>' + esc(b.baslik || "Tanıtım broşürü") + "</h1><p>" + esc(b.giris) + '</p><div class="dugmeler"><a class="dugme dugme-acik" href="indir.html">' + simge("indir") + 'Ücretsiz deneyin</a><button type="button" class="dugme dugme-cizgi" id="broYazdir">Yazdır / PDF kaydet</button></div><ol class="bro-icindekiler">' + icindekiler + "</ol></div>" + govde;
+    $("#broYazdir").addEventListener("click", function () { window.print(); });
+    galeriBagla();
+    var h = location.hash && document.getElementById(location.hash.slice(1));
+    if (h) h.scrollIntoView();
+  }
+
   function urunSayfasi(v) {
     var u = urunBul(v, URUN), g = v.genel;
     if (!u) { $("#icerik").innerHTML = '<div class="kap durum-kutu">Ürün bulunamadı.</div>'; return; }
@@ -159,9 +198,7 @@
         return '<figure class="video"><div class="video-kutu">' + oynatici + "</div>" + (x.baslik ? "<figcaption>" + esc(x.baslik) + "</figcaption>" : "") + "</figure>";
       }).join("") + "</div></div></section>" : "";
     var gor = (u.gorseller || []).filter(function (x) { return x && x.dosya; });
-    var galeri = gor.length ? '<section class="bolum" style="padding-top:0"><div class="kap"><h2>Ekran görüntüleri</h2><div class="galeri">' +
-      gor.map(function (x) { return '<figure><img src="' + esc(x.dosya) + '" alt="' + esc(x.aciklama) + '" loading="lazy"><figcaption>' + esc(x.aciklama) + "</figcaption></figure>"; }).join("") +
-      "</div></div></section>" : "";
+    var galeri = gor.length ? '<section class="bolum" style="padding-top:0"><div class="kap"><h2>Ekran görüntüleri</h2>' + galeriKutulari(gor) + "<p style=\"margin-top:1.2rem\"><a href=\"tanitim.html\">Bütün ekranlar ve anlatımları: tanıtım broşürü →</a></p></div></section>" : "";
 
     $("#icerik").innerHTML =
       '<section class="urun-giris"><div class="kap"><div><h1>' + esc(u.ad) + '</h1><div class="tam">' + esc(u.tamAd) + '</div><p class="slogan">' + esc(u.slogan) + "</p><p>" + esc(u.kisa) + "</p>" +
@@ -172,14 +209,7 @@
       '<section class="bolum" style="padding-top:0"><div class="kap iki-sutun"><div class="gereksinim"><h2 style="font-size:1.4rem">Sistem gereksinimleri</h2><ul>' +
       (u.gereksinimler || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul></div><div class="sss"><h2 style="font-size:1.4rem">Sık sorulanlar</h2>' + sss + "</div></div></section>" +
       fiyatBandi(g);
-
-    // Ekran görüntüsünü büyüt
-    Array.prototype.forEach.call(document.querySelectorAll(".galeri img"), function (img) {
-      img.addEventListener("click", function () {
-        var k = document.createElement("div"); k.className = "buyuk"; k.innerHTML = '<img src="' + img.src + '" alt="' + esc(img.alt) + '">';
-        k.addEventListener("click", function () { k.remove(); }); document.body.appendChild(k);
-      });
-    });
+    galeriBagla();
   }
 
   // Başlığı olan her anlatım görünür; videosu ya da görseli olmayanlar yazılı anlatım olarak gösterilir
@@ -314,7 +344,7 @@
         var dugme = d.url ? '<a class="dugme ' + (d.tur === "kurulum" ? "dugme-acik" : "dugme-cizgi") + '" href="' + esc(d.url) + '"' + (d.tur === "kurulum" ? "" : ' target="_blank" rel="noopener"') + ">" +
           (d.tur === "kurulum" ? "İndir" : "Aç") + "</a>" : '<span class="yakinda">Bağlantı yakında eklenecek</span>';
         return '<div class="indirme"><div class="indirme-simge">' + simge(d.tur === "kilavuz" ? "kilavuz" : "indir") + "</div><div><h3>" + esc(d.ad) +
-          (d.surum ? '<span class="surum">v' + esc(surumYaz(d.surum)) + "</span>" : "") + "</h3><p>" + esc(d.aciklama) + "</p></div>" + dugme + "</div>";
+          (d.surum ? '<span class="surum" data-adres="' + esc(d.url) + '">v' + esc(surumYaz(d.surum)) + "</span>" : "") + "</h3><p>" + esc(d.aciklama) + "</p></div>" + dugme + "</div>";
       }).join("");
       return '<div class="indirme-grup" id="' + esc(u.kod) + '"><h2><img src="assets/img/tys-simge.webp" alt="">' + esc(u.ad) + ' <small style="font-weight:400;color:var(--soluk);font-size:1rem">' + esc(u.slogan) + "</small></h2>" +
         (satir || '<p class="yakinda">Bu ürün için henüz dosya eklenmedi.</p>') + "</div>";
@@ -327,7 +357,22 @@
     $("#icerik").innerHTML =
       '<section class="sayfa-baslik"><div class="kap"><h1>İndirme merkezi</h1><p>Kurulum dosyaları her zaman en son sürümü indirir. Kurulumda yardım için ' + esc(v.genel.telefon) + " numarasını arayın.</p></div></section>" +
       '<section class="bolum"><div class="kap">' + gruplar + "</div></section>" +
+      ((v.kurulumAdimlari || []).length ? '<section class="bolum" style="padding-top:0"><div class="kap"><div class="gereksinim"><h2 style="font-size:1.4rem">Nasıl kurulur?</h2><ol>' +
+        v.kurulumAdimlari.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ol></div></div></section>" : "") +
       (notlar ? '<section class="bolum" style="padding-top:0"><div class="kap"><h2>Sürüm notları</h2><ol class="surumler">' + notlar + "</ol></div></section>" : "");
+    surumGuncelle();
+  }
+
+  // Sürüm etiketini GitHub'daki son sürümden okur; okunamazsa panelde yazılan sürüm kalır
+  function surumGuncelle() {
+    Array.prototype.forEach.call(document.querySelectorAll(".surum[data-adres]"), function (e) {
+      var m = /^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/releases\/latest\/download\//.exec(e.getAttribute("data-adres"));
+      if (!m) return;
+      fetch("https://api.github.com/repos/" + m[1] + "/releases/latest")
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { if (j && j.tag_name) e.textContent = "v" + surumYaz(j.tag_name); })
+        .catch(function () { });
+    });
   }
 
   // ── İletişim ──────────────────────────────────────────
@@ -354,6 +399,7 @@
       else if (SAYFA === "indir") indirSayfasi(v);
       else if (SAYFA === "iletisim") iletisimSayfasi(v);
       else if (SAYFA === "egitim") egitimSayfasi(v);
+      else if (SAYFA === "tanitim") brosurSayfasi(v);
       if (location.hash && SAYFA !== "egitim") { var h = document.getElementById(location.hash.slice(1)); if (h) h.scrollIntoView(); }
     })
     .catch(function (e) {
