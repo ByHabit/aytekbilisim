@@ -188,6 +188,8 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .indirme h3 { margin: 0 0 .15rem; font-size: 1.1rem; }
 .indirme p { margin: 0; color: var(--soluk); font-size: .97rem; }
 .indirme .surum { display: inline-block; margin-left: .5rem; font-size: .85rem; font-weight: 500; color: var(--mavi-koyu); background: #E8F1FF; padding: .05rem .5rem; border-radius: 6px; vertical-align: .1em; }
+.indirme .arac-maddeler { margin: .5rem 0; padding-left: 1.2rem; font-size: .95rem; }
+.indirme p.arac-not { font-size: .88rem; }
 .yakinda { color: var(--soluk); font-style: italic; white-space: nowrap; }
 
 .surumler { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--cizgi); }

@@ -387,8 +387,8 @@
     "icerikler": []
   },
   "_panel": {
-    "kayit": 14,
-    "zaman": "2026-12-28T15:00:00.000Z",
+    "kayit": 15,
+    "zaman": "2027-01-01T11:30:00.000Z",
     "not": "Bu bölümü panel yazar; değiştirmeyin."
   },
   "kurulumAdimlari": [
@@ -773,5 +773,19 @@
         ]
       }
     ]
-  }
+  },
+  "araclar": [
+    {
+      "ad": "Paylaşım Asistanı",
+      "surum": "1.0.0",
+      "url": "indir/PaylasimAsistani.exe",
+      "aciklama": "Yerel ağda klasör ve yazıcı paylaşımını kurar. Ana bilgisayarda paylaşımı ayarlarsınız, diğer bilgisayarlar ağda onu bulup bağlanır.",
+      "maddeler": [
+        "Ana bilgisayar ve terminal kipleri",
+        "Yazıcı paylaşımı ve ağ yazıcısı kurma",
+        "Bilgisayarlar arası sohbet ve dosya gönderme"
+      ],
+      "not": "Windows programıdır ve yönetici izni ister. Windows “bilgisayarınızı korudu” uyarısı gösterirse “Ek bilgi”, sonra “Yine de çalıştır” düğmesine basın."
+    }
+  ]
 }

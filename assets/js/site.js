@@ -349,6 +349,13 @@
       return '<div class="indirme-grup" id="' + esc(u.kod) + '"><h2><img src="assets/img/tys-simge.webp" alt="">' + esc(u.ad) + ' <small style="font-weight:400;color:var(--soluk);font-size:1rem">' + esc(u.slogan) + "</small></h2>" +
         (satir || '<p class="yakinda">Bu ürün için henüz dosya eklenmedi.</p>') + "</div>";
     }).join("");
+    var araclar = (v.araclar || []).map(function (d) {
+      return '<div class="indirme"><div class="indirme-simge">' + simge("indir") + "</div><div><h3>" + esc(d.ad) +
+        (d.surum ? '<span class="surum">v' + esc(surumYaz(d.surum)) + "</span>" : "") + "</h3><p>" + esc(d.aciklama) + "</p>" +
+        ((d.maddeler || []).length ? '<ul class="arac-maddeler">' + d.maddeler.map(function (m) { return "<li>" + esc(m) + "</li>"; }).join("") + "</ul>" : "") +
+        (d.not ? '<p class="arac-not">' + esc(d.not) + "</p>" : "") + '</div><a class="dugme dugme-acik" href="' + esc(d.url) + '" download>İndir</a></div>';
+    }).join("");
+    if (araclar) gruplar += '<div class="indirme-grup" id="ucretsiz-araclar"><h2>Ücretsiz araçlar</h2>' + araclar + "</div>";
     var notlar = (v.surumNotlari || []).map(function (n) {
       var u = urunBul(v, n.urun);
       return "<li><h3>" + esc(u ? u.ad : n.urun) + " v" + esc(surumYaz(n.surum)) + '</h3><div class="tarih">' + esc(n.tarih) + "</div><ul>" +
